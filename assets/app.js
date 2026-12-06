@@ -20,7 +20,7 @@
         { id: "6,14 m", price: 41.8, label: "$41,80" },
         { id: "7 m", price: 53, label: "$53" }
       ],
-      extra: "Cumbrero $9"
+      extra: "Cumbrero principal $12. Cumbrero lateral $9"
     },
     trap: {
       id: "trap",
@@ -37,7 +37,7 @@
         { id: "4 m", price: 28, label: "$28" },
         { id: "5 m", price: 35, label: "$35" },
         { id: "6 m", price: 42, label: "$42" },
-        { id: "7 m", price: 49, label: "$49" }
+        { id: "7 m", price: 50, label: "$50" }
       ],
       extra: ""
     }
